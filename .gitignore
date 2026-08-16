@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+.vscode/
+.pytest_cache/
+
+# trained policies and tensorboard logs are too big to keep in git,
+# the figures and the sweep csv files are kept
+results/checkpoints/
+results/logs/
